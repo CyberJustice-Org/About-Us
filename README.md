@@ -1,4 +1,4 @@
-# Cyber Justice Organization (CJO) 🇸🇪
+# Cyber Justice Organization (CJ) 🇸🇪
 
 ## Who We Are
 Cyber Justice is a Sweden-based professional entity dedicated to auditing, security research, and maintaining community integrity within the digital software landscape. Our mission is to protect developers and users from malicious actors and "skidding" culture by promoting transparency and high-quality software standards.
